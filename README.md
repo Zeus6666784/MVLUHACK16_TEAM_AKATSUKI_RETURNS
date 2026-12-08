@@ -1,0 +1,24 @@
+# CareConnect Maharashtra
+
+![TypeScript](https://img.shields.io/badge/TypeScript-305B86?style=flat-square) ![Express + MongoDB](https://img.shields.io/badge/Express%20%2B%20MongoDB-397251?style=flat-square)
+
+A rural healthcare referral prototype that follows a case from the initial assessment to the receiving facility and the recorded outcome.
+
+**Referral journey**  
+Assessment → Facility selection → Referral → Follow-up
+
+## Find the API in your checkout
+
+| Version | Run the API in | Health check |
+| --- | --- | --- |
+| Full hackathon project | `CARECONNECT/server/` | `GET /api/v1/health` |
+| Standalone backend | Repository root | `GET /health` |
+
+## Local development
+
+1. Install Node.js and npm, then start a development MongoDB instance.
+2. In the API directory, configure `MONGODB_URI` for your database. Review that checkout's configuration for optional integrations.
+3. Run `npm install`, then `npm run dev`. On the default port, send the health request to `http://localhost:5000`.
+4. In the full version, configure the API address in `CARECONNECT/client/` using its environment example. Run `npm install` and `npm run dev` there in a separate terminal.
+
+Both APIs include authentication, patients, facilities, triage records, and referrals. The full version also has a React/Vite interface and workflow documentation in `CARECONNECT/docs/`. Use fictional cases when demonstrating the prototype.
